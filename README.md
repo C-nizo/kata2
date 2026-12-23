@@ -128,4 +128,4 @@ El historial conserva las tres implementaciones y permite consultar su evolució
 
 ## Vídeo explicativo
 
-Pendiente de incorporación.
+https://youtu.be/wN0uGvrHv6A
